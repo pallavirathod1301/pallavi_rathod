@@ -1,5 +1,5 @@
 # Hi ,I'm Pallavi Rathod
-Electronics and Telecommunication Engineering Student 
+Electronics and Telecommunication Engineering Student  
 learning python , Java , SQL
 Interested in Arduino & Embedded Systems
 
@@ -10,5 +10,5 @@ Interested in Arduino & Embedded Systems
 -Arduino
 -Git & Github
 
-##Projects 
+## Projects 
 -student manaagement system (Java)
