@@ -36,7 +36,7 @@ Student Intern – VNIT Nagpur
 5G Summer School
 
 ###  Connect With Me
-- LinkedIn: [Add your LinkedIn URL]
+- LinkedIn: www.linkedin.com/in/pallavi-rathod
 - GitHub: https://github.com/pallavirathod1301
 
 *Always learning, building, and exploring new technologies.*
